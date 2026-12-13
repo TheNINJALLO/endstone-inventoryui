@@ -1,4 +1,4 @@
-"""Bedrock cereal ItemStackRequest decoder (BDS 1.26.60, protocol 2225)."""
+"""Bedrock cereal ItemStackRequest decoder (BDS 1.26.70, protocol 2259)."""
 
 from dataclasses import dataclass, field
 

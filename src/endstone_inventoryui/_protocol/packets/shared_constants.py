@@ -9,8 +9,8 @@
 class SharedConstants:
     @staticmethod
     def get_network_protocol_version() -> int:
-        return 2225
+        return 2259
 
     @staticmethod
     def get_minecraft_version() -> str:
-        return "26.65"
+        return "26.70"
